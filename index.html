@@ -7,10 +7,12 @@
     <link rel="shortcut icon" href="img/icon.ico" type="image/x-icon" />
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
 </head>
 <body>
     <header>
@@ -29,7 +31,7 @@
         <section id="home" class="hero">
             <div class="div-center">
                 <div class="div-box">
-                    <div class="col-md-12">
+                    <div class="row">
                         <div class="col-md-6">
                             <div class="div-center">
                                 <img src="img/pic1.png">
@@ -40,7 +42,7 @@
                                 <div>
                                     <h1>Turning ideas into working solutions</h1>
                                     <p>Full Stack Developer focused on real-world systems, not just code.</p>
-                                    <a href="Resume.pdf" class="btn outline" target="_blank">Resume</a>
+                                    <a href="Resume.pdf" class="btnc outline-c" target="_blank"><i class="fa-solid fa-eye me-2"></i> View Resume</a>
                                 </div>
                             </div>
                         </div>
@@ -79,74 +81,224 @@
                             <div class="col-md-12">
                                 <h1>Projects</h1>
                                 <hr />
-                                <div class="projects">
-                                    <div class="card">
-                                        <div style="text-align:center">
-                                            <img src="img/EcoLogo_1.png" />
+
+                                <div class="project-list">
+
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/eco_login.png"
+                                             onclick="openGallery(0)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Enterprise Application</div>
+
+                                            <h3 class="project-title">Ecoverde Homes Management System</h3>
+
+                                            <p class="project-description">
+                                                An internal system of Ecoverde Homes which consist of HRIS, Finance, Broker/Agent System, Inventory, Manpower Tracking, IT Ticketing, Loan Document Management and others.
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>ASP.NET Legacy</span>
+                                                <span>C#</span>
+                                                <span>JavaScript</span>
+                                                <span>jQuery</span>
+                                                <span>MariaDB</span>
+                                                <span>Bootstrap</span>
+                                            </div>
+
+                                            <p class="project-description mt-3">
+                                                Link : <a href="https://system.ecoverdehomes.com:5690/" style="text-decoration:none" target="_blank">https://system.ecoverdehomes.com</a>
+                                            </p>
+
                                         </div>
-                                        <h3>Ecoverde Homes Website</h3>
-                                        <p>It provides key information about the company, such as its products or services, contact details, background, and updates, while also helping build credibility, attract customers, and support marketing and sales efforts.</p>
-                                        <p>
-                                            Techologies Used : Wordpress, HTML, CSS, JavaScript, jQuery, PHP and MariaDB as database.
-                                        </p>
-                                        <p>
-                                            Type : Web Development
-                                        </p>
-                                        <p>
-                                            Link : <a href="https://ecoverdehomes.com/" target="_blank">https://ecoverdehomes.com/</a>
-                                        </p>
                                     </div>
-                                    <div class="card">
-                                        <div style="text-align:center">
-                                            <img src="img/EcoLogo_1.png" />
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/eco_cloud.png"
+                                             onclick="openGallery(1)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Enterprise Application</div>
+
+                                            <h3 class="project-title">Ecoverde Homes Cloud Storage System</h3>
+
+                                            <p class="project-description">
+                                                An online service that allows users to store, access, and manage data over the internet instead of on local devices. It enables secure file backup, easy sharing, and access from anywhere.
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>ASP.NET Legacy</span>
+                                                <span>C#</span>
+                                                <span>JavaScript</span>
+                                                <span>jQuery</span>
+                                                <span>MariaDB</span>
+                                                <span>Bootstrap</span>
+                                            </div>
+
+                                            <p class="project-description mt-3">
+                                                Link : <a href="https://system.ecoverdehomes.com:5690/Cloud/Account/Login" style="text-decoration:none" target="_blank">https://cloud.ecoverdehomes.com</a>
+                                            </p>
                                         </div>
-                                        <h3>Ecoverde Homes Cloud Storage</h3>
-                                        <p>An online service that allows users to store, access, and manage data over the internet instead of on local devices. It enables secure file backup, easy sharing, and access from anywhere.</p>
-                                        <p>
-                                            Techologies Used : ASP. Net C# MVC, HTML, CSS, Javascript, jQuery and MariaDB as database.
-                                        </p>
-                                        <p>
-                                            Type : Web Development
-                                        </p>
-                                        <p>
-                                            Link : <a href="https://system.ecoverdehomes.com:5690/Cloud/Account/Login" target="_blank">https://cloud.ecoverdehomes.com/</a>
-                                        </p>
                                     </div>
-                                    <div class="card">
-                                        <div style="text-align:center">
-                                            <img src="img/EcoLogo_1.png" />
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/eco_wheel.png"
+                                             onclick="openGallery(2)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Entertainment</div>
+
+                                            <h3 class="project-title">Ecoverde Homes Spin Wheel Game</h3>
+
+                                            <p class="project-description">
+                                                A Ecoverde Homes Marketing game to encourage clients to play and win exciting prizes.
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>PHP</span>
+                                                <span>HTML</span>
+                                                <span>CSS</span>
+                                                <span>jQuery</span>
+                                                <span>MariaDB</span>
+                                                <span>Bootstrap</span>
+                                            </div>
+
+                                            <p class="project-description mt-3">
+                                                Link : <a href="https://ecoverdehomes.com/Games/spinwheel" style="text-decoration:none" target="_blank">https://ecoverdehomes.com</a>
+                                            </p>
+
                                         </div>
-                                        <h3>Spin Wheel Game</h3>
-                                        <p>A Ecoverde Homes Marketing game to encourage clients to play and win exciting prizes.</p>
-                                        <p>
-                                            Techologies Used : PHP, HTML, CSS, Javascript, jQuery and MariaDB as database.
-                                        </p>
-                                        <p>
-                                            Type : Web Development
-                                        </p>
-                                        <p>
-                                            Link : <a href="https://ecoverdehomes.com/Games/spinwheel" target="_blank">https://ecoverdehomes.com</a>
-                                        </p>
                                     </div>
-                                    <div class="card">
-                                        <div style="text-align:center">
-                                            <img src="img/EcoLogo_1.png" />
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/eco_website.png"
+                                             onclick="openGallery(3)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Website</div>
+
+                                            <h3 class="project-title">Ecoverde Homes Website</h3>
+
+                                            <p class="project-description">
+                                                It provides key information about the company, such as its products or services, contact details, background, and updates, while also helping build credibility, attract customers, and support marketing and sales efforts.
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>Wordpress</span>
+                                                <span>PHP</span>
+                                                <span>HTML</span>
+                                                <span>CSS</span>
+                                                <span>jQuery</span>
+                                                <span>MariaDB</span>
+                                                <span>Bootstrap</span>
+                                            </div>
+
+                                            <p class="project-description mt-3">
+                                                Link : <a href="https://ecoverdehomes.com/" style="text-decoration:none" target="_blank">https://ecoverdehomes.com</a>
+                                            </p>
+
                                         </div>
-                                        <h3>Management System</h3>
-                                        <p>An internal system of Ecoverde Homes which consist of HRIS, Finance, Broker/Agent System, Inventory, Manpower Tracking, IT Ticketing, Loan Document Management and others.</p>
-                                        <p>
-                                            Techologies Used : ASP. Net C# MVC, HTML, CSS, Javascript, jQuery and MariaDB as database.
-                                        </p>
-                                        <p>
-                                            Type : Web Development
-                                        </p>
-                                        <p>
-                                            Link : <a href="https://system.ecoverdehomes.com:5690" target="_blank">https://system.ecoverdehomes.com</a>
-                                        </p>
+                                    </div>
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/pd_login.png"
+                                             onclick="openGallery(4)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Enterprise Application</div>
+
+                                            <h3 class="project-title">Power Driven Management System</h3>
+
+                                            <p class="project-description">
+                                                An internal system which consist of HRIS, Accounting, Inventory, Purchase Order, Quotation Generation and others.
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>ASP.net Core</span>
+                                                <span>C#</span>
+                                                <span>HTML</span>
+                                                <span>CSS</span>
+                                                <span>jQuery</span>
+                                                <span>PostgreSQL</span>
+                                                <span>Bootstrap</span>
+                                            </div>
+
+                                            <p class="project-description mt-3">
+                                                Link : <a href="https://powerdriven.tail2293e9.ts.net/" style="text-decoration:none" target="_blank">https://system.powerdriven.com</a>
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/mmp_1.png"
+                                             onclick="openGallery(5)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Enterprise Application</div>
+
+                                            <h3 class="project-title">MMP Management System</h3>
+
+                                            <p class="project-description">
+                                                A centralized enterprise management platform designed
+                                                to streamline business operations, employee management,
+                                                purchasing, billing, inventory, document generation,
+                                                and other internal processes.
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>ASP.NET Core</span>
+                                                <span>C#</span>
+                                                <span>JavaScript</span>
+                                                <span>jQuery</span>
+                                                <span>PostgreSQL</span>
+                                                <span>Bootstrap</span>
+                                            </div>
+
+                                            <p class="project-description mt-3">
+                                                Link : <a href="https://system.mmpgroup.com.ph" style="text-decoration:none" target="_blank">https://system.mmpgroup.com.ph</a>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="project-card">
+
+                                        <img class="project-image"
+                                             src="img/pillar_11.png"
+                                             onclick="openGallery(6)">
+
+                                        <div class="project-content">
+
+                                            <div class="project-category">Mobile App</div>
+
+                                            <h3 class="project-title">The Pillar App</h3>
+
+                                            <p class="project-description">
+                                                A mobile application to manage work order assignment connected to MMP Web System
+                                            </p>
+
+                                            <div class="technology-list">
+                                                <span>ASP.NET Core MAUI</span>
+                                                <span>C#</span>
+                                                <span>REST API</span>
+                                                <span>PostgreSQL</span>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-
                         </div>
 
                     </div>
@@ -160,6 +312,56 @@
     <div class="hire">Hire Me</div>
     <div class="bulb">💡</div>
 
+    <div class="modal fade gallery-modal" id="projectGallery"
+         tabindex="-1" aria-hidden="true">
+
+        <div class="modal-dialog modal-fullscreen">
+
+            <div class="modal-content">
+
+                <div class="gallery-header">
+                    <h5 id="galleryTitle">Project Gallery</h5>
+
+                    <button type="button"
+                            class="btn-close btn-close-white"
+                            data-bs-dismiss="modal"
+                            aria-label="Close">
+                    </button>
+                </div>
+
+                <div class="gallery-image-wrapper">
+
+                    <button class="gallery-control gallery-prev"
+                            onclick="changeImage(-1)">
+                        &#8249;
+                    </button>
+
+                    <img id="galleryMainImage"
+                         class="gallery-image"
+                         src=""
+                         alt="Project screenshot">
+
+                    <button class="gallery-control gallery-next"
+                            onclick="changeImage(1)">
+                        &#8250;
+                    </button>
+
+                </div>
+
+                <div class="gallery-footer">
+                    <span id="galleryCounter"></span>
+
+                    <div class="gallery-thumbnails"
+                         id="galleryThumbnails">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/gallery.js" asp-append-version="true"></script>
     <script>
         function toggleDark() {
             document.body.classList.toggle("dark");

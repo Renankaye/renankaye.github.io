@@ -138,7 +138,7 @@ p {
     color: gray;
 }
 
-.btn {
+.btnc {
     padding: 10px 20px;
     border-radius: 6px;
     text-decoration: none;
@@ -150,16 +150,33 @@ p {
     color: white;
 }
 
-.outline {
+.outline-c {
     border: 1px solid var(--text);
     color: var(--text);
 }
 
 .projects {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 20px;
 }
+
+.subhead {
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    margin: 28px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.subhead img{
+    width:35px;
+    height:35px;
+}
+
 
 .card {
     background: var(--card);
@@ -226,6 +243,118 @@ form input, form textarea {
     margin-bottom: 10px;
 }
 
+/* Horizontal project card */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.project-card {
+    display: flex;
+    align-items: stretch;
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .25s ease;
+}
+
+    .project-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0,0,0,.07);
+    }
+
+.project-image {
+    width: 320px;
+    min-width: 320px;
+    height: 220px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    .project-image:hover {
+        opacity: .85;
+    }
+
+.project-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.project-category {
+    color: #d71920;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.project-title {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.project-description {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+    .technology-list span {
+        background: #f2f2f2;
+        color: #555;
+        padding: 6px 11px;
+        border-radius: 5px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+.view-gallery {
+    margin-top: 15px;
+    color: #d71920;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    width: fit-content;
+}
+
+
+@media(max-width: 768px) {
+    .project-card {
+        flex-direction: column;
+    }
+
+    .project-image {
+        width: 100%;
+        min-width: 100%;
+        height: 210px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .gallery-control {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+}
+
 @media(max-width: 900px) {
     nav a{
         font-size:12px;
@@ -249,3 +378,4 @@ form input, form textarea {
         object-fit: cover
     }
 }
+/* Keep gallery above page overlays */
